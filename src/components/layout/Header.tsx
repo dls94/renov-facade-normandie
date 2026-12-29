@@ -20,14 +20,15 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/95 px-6 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="group flex h-20 items-center overflow-hidden">
+        <Link href="/" className="group flex shrink-0 items-center">
           <Image
-            src="/images/logo-renov-facade.png"
+            src="/images/logo-renov-facade-normandie.png"
             alt="Renov'Façade Normandie"
-            width={220}
-            height={80}
+            width={1598}
+            height={558}
+            sizes="184px"
             priority
-            className="-ml-[7px] h-auto w-[200px] translate-y-[10px]"
+            className="h-16 w-auto"
           />
         </Link>
 
