@@ -41,13 +41,13 @@ export function Services() {
   return (
     <section
       id="prestations"
-      className="bg-white px-6 py-20 sm:py-24 lg:py-28"
+      className="bg-white px-6 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section heading */}
         <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr] lg:items-end">
           <div>
-            <p className="mb-4 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
               <span className="h-px w-8 bg-[#f58213]" />
               Nos prestations
             </p>
@@ -61,7 +61,7 @@ export function Services() {
           </div>
 
           <div className="max-w-xl lg:ml-auto">
-            <p className="text-lg leading-8 text-zinc-600">
+            <p className="text-base leading-7 text-zinc-600 sm:text-lg">
               De la façade aux extérieurs, nous vous accompagnons dans vos
               projets de rénovation avec le savoir-faire d'un artisan et plus
               de 30 ans d'expérience.
@@ -121,7 +121,7 @@ export function Services() {
 
           <a
             href="/contact"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#071522] px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#102536]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#071522] px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-[#102536]"
           >
             Demander un devis
             <ArrowUpRight className="h-4 w-4" />

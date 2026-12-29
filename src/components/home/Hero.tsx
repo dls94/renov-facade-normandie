@@ -12,7 +12,7 @@ export function Hero() {
 
         <div className="relative mx-auto grid max-w-7xl lg:min-h-[620px] lg:grid-cols-2">
             {/* Content */}
-            <div className="flex flex-col justify-center px-6 py-16 sm:px-10 lg:px-8 lg:py-20">
+            <div className="flex flex-col justify-center px-6 py-16 sm:py-20 lg:py-24 lg:pr-12 min-[1328px]:pl-0">
                 <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-white">
                     <span className="h-2 w-2 rounded-full bg-[#f58213]" />
                     Spécialiste de la rénovation extérieure
@@ -46,11 +46,11 @@ export function Hero() {
                 </a>
 
                 <a
-                href="tel:+33698452470"
+                href="tel:+33612345678"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-4 font-bold text-white transition-all hover:bg-white/10"
                 >
                 <Phone className="h-5 w-5 text-[#f58213]" />
-                06 98 45 24 70
+                06 12 34 56 78
                 </a>
             </div>
 

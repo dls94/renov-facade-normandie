@@ -2,7 +2,7 @@ export function ServicesHero() {
   return (
     <section className="bg-[#071522] px-6 pb-20 pt-32 sm:pb-24 sm:pt-36 lg:pb-28 lg:pt-40">
       <div className="mx-auto max-w-7xl">
-        <div className="max-w-4xl">
+        <div className="max-w-5xl">
           <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
             <span className="h-px w-8 bg-[#f58213]" />
             Nos prestations

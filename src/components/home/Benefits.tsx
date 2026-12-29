@@ -25,7 +25,7 @@ const benefits = [
 
 export function Benefits() {
   return (
-    <section className="bg-[#071522] px-6 py-16 sm:py-20">
+    <section className="bg-[#071522] px-6 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map((benefit) => {

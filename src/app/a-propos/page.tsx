@@ -46,14 +46,14 @@ export default function AProposPage() {
           </div>
 
           <div>
-            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] text-[#071522] sm:text-5xl">
+            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
               Des projets pensés
               <span className="block text-[#f58213]">
                 pour durer.
               </span>
             </h2>
 
-            <div className="mt-8 space-y-5 text-base leading-7 text-zinc-500 sm:text-lg">
+            <div className="mt-6 space-y-5 text-base leading-7 text-zinc-500 sm:text-lg">
               <p>
                 Chaque habitation possède ses particularités. Notre approche
                 consiste à étudier chaque projet avec attention afin de
@@ -80,7 +80,7 @@ export default function AProposPage() {
               Notre approche
             </p>
 
-            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] text-[#071522] sm:text-5xl lg:text-6xl">
+            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
               Une méthode simple.
               <span className="block text-[#f58213]">
                 Un travail soigné.
@@ -140,7 +140,7 @@ export default function AProposPage() {
                 Nos domaines d'intervention
               </p>
 
-              <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] text-[#071522] sm:text-5xl">
+              <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
                 Des solutions pour
                 <span className="block text-[#f58213]">
                   votre extérieur.
@@ -157,7 +157,7 @@ export default function AProposPage() {
             </Link>
           </div>
 
-          <div className="mt-12 grid border-t border-[#071522]/10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid border-t border-[#071522]/10 sm:grid-cols-2 lg:grid-cols-4">
             {[
               "Ravalement de façade",
               "Isolation extérieure",
@@ -182,11 +182,12 @@ export default function AProposPage() {
       <section className="bg-[#071522] px-6 py-16 sm:py-20 lg:py-24">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 sm:flex-row sm:items-end">
           <div className="max-w-3xl">
-            <p className="mb-5 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+              <span className="h-px w-8 bg-[#f58213]" />
               Votre projet
             </p>
 
-            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] text-white sm:text-5xl lg:text-6xl">
+            <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-white sm:text-5xl lg:text-6xl">
               Parlons de votre
               <span className="block text-[#f58213]">
                 projet.
@@ -196,7 +197,7 @@ export default function AProposPage() {
 
           <Link
             href="/contact"
-            className="inline-flex shrink-0 items-center gap-3 bg-[#f58213] px-6 py-4 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#d96f08]"
+            className="inline-flex shrink-0 items-center gap-3 rounded-full bg-[#f58213] px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-[#d96f08]"
           >
             Nous contacter
             <ArrowUpRight className="h-4 w-4" />

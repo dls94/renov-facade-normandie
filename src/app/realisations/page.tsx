@@ -33,7 +33,7 @@ export default function RealisationsPage() {
       </section>
 
       {/* Projets */}
-      <section className="bg-white px-6 py-14 sm:py-16 lg:py-20">
+      <section className="bg-white px-6 py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <ProjectsGrid />
         </div>
