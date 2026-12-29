@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(request: Request) {
   try {
     const body = await request.json();
@@ -25,6 +23,9 @@ export async function POST(request: Request) {
         { status: 400 },
       );
     }
+
+    // Créé à l'envoi : le build ne doit pas dépendre de la clé.
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
     const { error } = await resend.emails.send({
       from: "Renov'Façade Normandie <onboarding@resend.dev>",
