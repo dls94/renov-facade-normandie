@@ -34,16 +34,16 @@ const services = [
 
 export function ServicesGrid() {
   return (
-    <section className="bg-white px-6 py-20 sm:py-24 lg:py-24">
+    <section className="bg-white px-6 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl">
         {/* Introduction */}
-        <div className="mb-14 max-w-2xl">
-          <p className="mb-4 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+        <div className="mb-14 max-w-4xl">
+          <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
             <span className="h-px w-8 bg-[#f58213]" />
             Notre expertise
           </p>
 
-          <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl">
+          <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
             Des solutions adaptées
             <span className="block text-[#f58213]">
               à votre habitat.

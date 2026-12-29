@@ -17,17 +17,17 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/95 px-6 backdrop-blur">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="group flex items-center gap-3">
+        <Link href="/" className="group flex h-20 items-center overflow-hidden">
           <Image
             src="/images/logo-renov-facade.png"
             alt="Renov'Façade Normandie"
             width={220}
             height={80}
             priority
-            className="w-[220px] h-auto"
+            className="-ml-[7px] h-auto w-[200px] translate-y-[10px]"
           />
         </Link>
 
@@ -46,11 +46,11 @@ export function Header() {
 
         {/* CTA desktop */}
         <Link
-          href="tel:+33698452470"
+          href="tel:+33612345678"
           className="hidden items-center gap-2 rounded-full bg-[#f58213] px-5 py-3 text-sm font-bold text-white shadow-sm transition-all hover:bg-[#d96f08] hover:shadow-md lg:flex"
         >
           <Phone className="h-4 w-4" />
-          06 98 45 24 70
+          06 12 34 56 78
         </Link>
 
         {/* Mobile menu button */}
@@ -66,7 +66,7 @@ export function Header() {
 
       {/* Mobile navigation */}
       {isOpen && (
-        <div className="border-t border-zinc-200 bg-white px-4 py-5 lg:hidden">
+        <div className="border-t border-zinc-200 -mx-6 bg-white px-6 py-5 lg:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col">
             {navigation.map((item) => (
               <Link
@@ -80,11 +80,11 @@ export function Header() {
             ))}
 
             <Link
-              href="tel:+33698452470"
+              href="tel:+33612345678"
               className="mt-5 flex items-center justify-center gap-2 rounded-xl bg-[#f58213] px-5 py-4 font-bold text-white"
             >
               <Phone className="h-5 w-5" />
-              06 98 45 24 70
+              06 12 34 56 78
             </Link>
           </nav>
         </div>

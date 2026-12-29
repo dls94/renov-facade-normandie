@@ -27,12 +27,12 @@ const advantages = [
 
 export function WhyUs() {
   return (
-    <section className="bg-[#071522] px-6 py-20 sm:py-24 lg:py-24">
+    <section className="bg-[#071522] px-6 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           {/* Heading */}
           <div>
-            <p className="mb-4 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
               <span className="h-px w-8 bg-[#f58213]" />
               Notre engagement
             </p>
@@ -44,7 +44,7 @@ export function WhyUs() {
               </span>
             </h2>
 
-            <p className="mt-7 max-w-md text-base leading-7 text-zinc-400">
+            <p className="mt-6 max-w-md text-base leading-7 text-zinc-400">
               Depuis plus de 30 ans, nous accompagnons nos clients dans leurs
               projets de rénovation extérieure en Normandie.
             </p>

@@ -76,11 +76,12 @@ export default function ContactPage() {
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           {/* Informations */}
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+              <span className="h-px w-8 bg-[#f58213]" />
               Nous contacter
             </p>
 
-            <h2 className="mt-4 font-heading text-4xl font-bold uppercase leading-[0.95] text-[#071522] sm:text-5xl">
+            <h2 className="mt-5 font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
               Un projet ?
               <span className="block text-[#f58213]">Échangeons.</span>
             </h2>
@@ -90,7 +91,7 @@ export default function ContactPage() {
                 href="tel:+33612345678"
                 className="group flex items-start gap-4"
               >
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#071522] text-white">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#071522] text-white">
                   <Phone className="h-5 w-5" />
                 </div>
 
@@ -108,7 +109,7 @@ export default function ContactPage() {
                 href="mailto:contact@renov-facade-normandie.fr"
                 className="group flex items-start gap-4"
               >
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#071522] text-white">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#071522] text-white">
                   <Mail className="h-5 w-5" />
                 </div>
 
@@ -123,7 +124,7 @@ export default function ContactPage() {
               </a>
 
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#071522] text-white">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#071522] text-white">
                   <MapPin className="h-5 w-5" />
                 </div>
 
@@ -241,7 +242,7 @@ export default function ContactPage() {
             <button
               type="submit"
               disabled={isSending}
-              className="mt-8 inline-flex items-center gap-3 bg-[#f58213] px-6 py-4 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#d96f08]"
+              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#f58213] px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-[#d96f08]"
             >
               {isSending ? "Envoi en cours..." : "Envoyer ma demande"}
               <ArrowUpRight className="h-4 w-4" />

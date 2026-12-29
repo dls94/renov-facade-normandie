@@ -16,7 +16,7 @@ export function ServiceAdvantages({
   advantages,
 }: ServiceAdvantagesProps) {
   return (
-    <section className="pt-12 pb-16 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
+    <section className="bg-white px-6 pb-16 sm:pb-20 lg:pb-24">
       <div className="mx-auto w-full max-w-7xl">
         {/* Titre */}
         <div className="max-w-6xl">
@@ -25,20 +25,20 @@ export function ServiceAdvantages({
             Les avantages
           </p>
 
-          <h2 className="font-heading text-5xl font-bold uppercase leading-[0.9] tracking-tight text-[#071522] sm:text-6xl">
-            {advantages.title}{" "}
-            <span className="text-[#f58213]">{advantages.highlight}</span>
+          <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
+            {advantages.title}
+            <span className="block text-[#f58213]">{advantages.highlight}</span>
           </h2>
         </div>
 
         {/* Grille */}
-        <div className="mx-auto mt-12 w-full max-w-[720px]">
-          <div className="grid w-full grid-cols-2 border-t border-[#071522]/10">
+        <div className="mt-14">
+          <div className="grid sm:grid-cols-2 border-t border-[#071522]/10">
             {advantages.items.map((advantage, index) => (
               <article
                 key={advantage.number}
-                className={`min-h-[290px] border-b border-[#071522]/10 px-8 py-10 lg:px-10 ${
-                  index % 2 === 0 ? "border-r" : ""
+                className={`border-b border-[#071522]/10 px-6 py-8 sm:px-8 sm:py-10 lg:px-10 ${
+                  index % 2 === 0 ? "sm:border-r" : ""
                 }`}
               >
                 <span className="text-sm font-medium text-[#f58213]">

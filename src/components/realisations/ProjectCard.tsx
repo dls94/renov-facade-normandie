@@ -17,7 +17,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       href={`/realisations/${project.slug}`}
       className="group block"
     >
-      <div className="relative aspect-[4/3] overflow-hidden">
+      <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
         <Image
           src={project.image}
           alt={project.title}

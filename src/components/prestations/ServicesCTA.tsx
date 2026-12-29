@@ -10,7 +10,7 @@ export function ServicesCTA() {
           <span className="h-px w-8 bg-[#f58213]" />
         </p>
 
-        <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] text-[#071522] sm:text-5xl lg:text-6xl">
+        <h2 className="font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-[#071522] sm:text-5xl lg:text-6xl">
           Votre projet mérite
           <span className="block text-[#f58213]">
             le bon savoir-faire.
@@ -23,7 +23,7 @@ export function ServicesCTA() {
         </p>
 
         <a
-          href="#contact"
+          href="/contact"
           className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#f58213] px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-[#071522]"
         >
           Parlons de votre projet

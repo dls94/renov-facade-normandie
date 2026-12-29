@@ -4,7 +4,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="bg-white px-6 py-20 sm:py-24 lg:py-28"
+      className="bg-white px-6 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         <div className="overflow-hidden rounded-3xl bg-[#f58213]">
@@ -15,7 +15,7 @@ export function Contact() {
                 Votre projet
               </p>
 
-              <h2 className="mt-6 max-w-3xl font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-white sm:text-5xl lg:text-6xl">
+              <h2 className="mt-5 max-w-3xl font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 Parlons de votre
                 <span className="block text-[#071522]">
                   projet de rénovation.
@@ -31,11 +31,11 @@ export function Contact() {
 
             <div className="flex flex-col justify-center gap-4 bg-[#071522] p-8 sm:p-12 lg:min-w-[360px] lg:p-14">
               <a
-                href="tel:+33698452470"
+                href="tel:+33612345678"
                 className="inline-flex h-14 items-center justify-center gap-3 rounded-full border border-white/20 px-6 font-bold text-white transition-colors hover:border-[#f58213] hover:text-[#f58213]"
               >
                 <Phone className="h-5 w-5" />
-                06 98 45 24 70
+                06 12 34 56 78
               </a>
 
               <a

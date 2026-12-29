@@ -23,13 +23,13 @@ export function Projects() {
   return (
     <section
       id="realisations"
-      className="bg-[#071522] px-6 py-20 sm:py-24 lg:py-28"
+      className="bg-[#071522] px-6 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         {/* Heading */}
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="mb-4 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
               <span className="h-px w-8 bg-[#f58213]" />
               Nos réalisations
             </p>

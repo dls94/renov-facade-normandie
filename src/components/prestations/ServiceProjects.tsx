@@ -18,12 +18,12 @@ export function ServiceProjects({ projects }: ServiceProjectsProps) {
         {/* En-tête */}
         <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="mb-4 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
+            <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.2em] text-[#f58213]">
               <span className="h-px w-8 bg-[#f58213]" />
               Nos réalisations
             </p>
 
-            <h2 className="max-w-2xl font-heading text-4xl font-bold uppercase leading-[0.95] text-white sm:text-5xl lg:text-6xl">
+            <h2 className="max-w-2xl font-heading text-4xl font-bold uppercase leading-[0.95] tracking-tight text-white sm:text-5xl lg:text-6xl">
               Découvrez notre
               <span className="block text-[#f58213]">
                 travail.
@@ -45,7 +45,7 @@ export function ServiceProjects({ projects }: ServiceProjectsProps) {
           {/* Grande réalisation */}
           {projects[0] && (
             <article>
-              <div className="group overflow-hidden">
+              <div className="group overflow-hidden rounded-2xl">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
                     src={projects[0].image}
@@ -72,7 +72,7 @@ export function ServiceProjects({ projects }: ServiceProjectsProps) {
           <div className="flex flex-col gap-10">
             {projects.slice(1).map((project) => (
               <article key={project.title}>
-                <div className="group overflow-hidden">
+                <div className="group overflow-hidden rounded-2xl">
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={project.image}
